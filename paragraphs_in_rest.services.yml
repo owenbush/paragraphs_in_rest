@@ -1,0 +1,5 @@
+services:
+  paragraphs_in_rest.nested_err:
+    class: Drupal\paragraphs_in_rest\Normalizer\NestedERRNormalizer
+    tags:
+      - { name: normalizer, priority: 10 }

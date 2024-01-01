@@ -1,0 +1,8 @@
+name: Paragraphs in REST
+type: module
+description: "Provides a custom data normalizer to resolve nested entity reference revisions."
+core_version_requirement: ^10
+package: paragraphs
+dependencies:
+  - rest:rest
+  - paragraphs:paragraphs
