@@ -48,7 +48,7 @@ Enable the following modules -
   - Paragraphs
   - Entity Reference Revisions
 
- 
+
 ## Maintainers
 
-gslexie - https://www.drupal.org/u/gslexie
+- gslexie - https://www.drupal.org/u/gslexie

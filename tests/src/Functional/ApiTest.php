@@ -71,15 +71,25 @@ class ApiTest extends BrowserTestBase {
 
     $paragraphColumn = $paragraphStorage->create([
       'type' => 'columns',
-      'field_column1' => [['target_id' => $paragraph1->id(), 'target_revision_id' => $paragraph1->getRevisionId()]],
-      'field_column2' => [['target_id' => $paragraph2->id(), 'target_revision_id' => $paragraph2->getRevisionId()]],
+      'field_column1' => [[
+        'target_id' => $paragraph1->id(),
+        'target_revision_id' => $paragraph1->getRevisionId(),
+      ],
+      ],
+      'field_column2' => [[
+        'target_id' => $paragraph2->id(),
+        'target_revision_id' => $paragraph2->getRevisionId(),
+      ],
+      ],
     ]);
     $paragraphColumn->save();
 
     $node = $this->drupalCreateNode([
       'type' => 'article',
-      'field_components' => [
-        ['target_id' => $paragraphColumn->id(), 'target_revision_id' => $paragraphColumn->getRevisionId()],
+      'field_components' => [[
+        'target_id' => $paragraphColumn->id(),
+        'target_revision_id' => $paragraphColumn->getRevisionId(),
+      ],
       ],
     ]);
     $node->save();
