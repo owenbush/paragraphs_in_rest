@@ -4,5 +4,5 @@ description: "Provides a custom data normalizer to resolve nested entity referen
 core_version_requirement: ^10
 package: Paragraphs
 dependencies:
-  - rest:rest
+  - drupal:rest
   - paragraphs:paragraphs
