@@ -1,0 +1,12 @@
+{
+  "name": "drupal/paragraphs_in_rest",
+  "description": "Provides a custom data normalizer to resolve nested entity reference revisions.",
+  "type": "drupal-module",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "drupal/paragraphs": "^1.15"
+  },
+  "require-dev": {
+    "drupal/paragraphs": "^1.15"
+  }
+}
